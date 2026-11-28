@@ -9,4 +9,6 @@ precast_estimator.db
 *.sqlite3
 AGENT.md
 skills.md
+agent.py
+
 
